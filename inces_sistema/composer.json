@@ -1,0 +1,11 @@
+{
+    "require": {
+        "google/apiclient": "^2.12.1",
+        "php": ">=7.4"
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "if [ -f vendor/google/apiclient/src/Google/Client.php ]; then mv vendor/google/apiclient/src/Google/Client.php vendor/google/apiclient/src/Client.php; fi"
+        ]
+    }
+}
